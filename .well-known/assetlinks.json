@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.zix_musfiq.studyspire",
+    "sha256_cert_fingerprints": ["FA:45:1E:4C:FD:A4:87:7F:68:04:1B:E2:43:F4:50:14:04:BA:94:ED:C0:84:A5:30:16:CB:19:65:D6:64:D3:B7"]
+  }
+}]
